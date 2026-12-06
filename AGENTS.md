@@ -51,6 +51,10 @@ without a person closing the window.
   - `src/scenes/gallery/` — the widget gallery: one scene and one file per
     family of widgets, listed in `GalleryPages.hpp`. When a widget is added
     to guillaume, show it on the page of its family.
+  - `src/scenes/widgets/` — the per-widget example pages: one scene and one
+    file per widget, listed in `WidgetExamples.hpp` and selected by slug in
+    `WidgetExamples.cpp`. Each widget also has a page under
+    `docs/getting-started/`, and its family page has a button that opens it.
   - `src/AppContext.*`, `src/Frame.*` — state and per-frame helpers shared by
     the hosts and the scenes.
   - `src/scripting/Services.hpp` — the plain state the hosts fill and Python

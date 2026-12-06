@@ -11,7 +11,9 @@ desktop (macOS, Linux, Windows) and on Meta headsets (Android, OpenXR):
 
 Each page explains what the library does on its own, what it leaves to the
 others, which parts the application uses and where they appear in the code.
-[docs/README.md](docs/README.md) shows how the three fit together.
+[docs/README.md](docs/README.md) shows how the three fit together, and
+[docs/getting-started/README.md](docs/getting-started/README.md) has one page
+per widget, quoting the scene that runs it.
 
 Clone it, build it, and you get a window with a few widgets and a Python
 script driving one of them. Then replace the scene and the script with your
@@ -70,13 +72,14 @@ src/                      code shared by every platform
   Frame.hpp               what every host does around a frame
   scenes/HomeScene.cpp    the start-up scene: build your UI here
   scenes/gallery/         the widget gallery: one scene per widget family
+  scenes/widgets/         one example scene per widget, opened by slug
   scripting/Services.hpp  the state the hosts fill and Python can see
   scripting/Scripting.*   the Python bindings
 platforms/
   desktop/main.cpp        the desktop host: start-up order and frame loop
   desktop/ScriptingTour.* the tour of the scripting runtime
   android/                the Gradle project for Meta headsets
-docs/                     one page per library: what it does and where we use it
+docs/                     one page per library and one getting-started page per widget
 scripts/app.py            the Python hooks
 scripts/features.py       the Python side of the scripting tour
 assets/                   your models, images and textures
@@ -124,7 +127,7 @@ way to see it run.
 ### guillaume: the widget gallery
 
 The `Widget gallery` and `Theme and storage` buttons of the start-up scene
-open eleven pages, one scene and one source file each, under
+open eleven family pages, one scene and one source file each, under
 `src/scenes/gallery/`:
 
 | Page | File | What it shows |
@@ -141,13 +144,34 @@ open eleven pages, one scene and one source file each, under
 | 10 | `ThemePage.cpp` | colour schemes, a theme token changed at run time, accessibility |
 | 11 | `StoragePage.cpp` | `LocalStorage` (kept after a restart) and `SessionStorage` |
 
+Below each family page sit the per-widget example pages: one scene under
+`src/scenes/widgets/` and one page under `docs/getting-started/` per widget,
+with a Back button to its family. They follow the same order:
+
+| Family | Widget pages |
+| --- | --- |
+| Buttons | `button`, `icon-button`, `floating-action-button`, `extended-floating-action-button`, `floating-action-button-menu`, `segmented-button` |
+| Selection | `checkbox`, `radio-button`, `radio-group`, `switch`, `chip` |
+| Text | `text`, `icon`, `image`, `text-field`, `search` |
+| Containers | `surface`, `card`, `view` |
+| Lists | `divider`, `badge`, `list` |
+| Feedback | `progress-indicator`, `loading-indicator`, `snackbar`, `dialog`, `menu`, `tooltip` |
+| Navigation | `app-bar`, `navigation-bar` |
+| Drawer | `navigation-drawer` |
+| Mesh | `mesh` |
+
 `Page.cpp` holds what the pages share: the column, the rows (nested views)
-and the Previous / Home / Next buttons, which are scene transitions. Every
-interaction prints a `[gallery]` line in the terminal. To start on a page:
+and the navigation buttons, which are scene transitions. Every interaction
+prints a `[gallery]` line in the terminal. To start on a family page, or on
+one widget's page:
 
 ```sh
 GETTING_STARTED_PAGE=6 ./build/bin/getting_started
+GETTING_STARTED_WIDGET=button ./build/bin/getting_started
 ```
+
+The [getting-started index](docs/getting-started/README.md) has the scene and
+the documentation page of every slug.
 
 Pages 1 to 9 follow guillaume's own
 [widget gallery](https://github.com/etib-corp/guillaume/tree/main/examples/evan).
@@ -198,8 +222,10 @@ evan's own switches are environment variables, for example `EVAN_STATS=1`,
 
 Edit `HomeScene::onEnter()` in `src/scenes/HomeScene.cpp`. Each widget has a
 builder under `guillaume/entities/`. The
+[getting-started pages](docs/getting-started/README.md) show one builder call
+per widget in a scene you can run, and the
 [widget gallery](https://github.com/etib-corp/guillaume/tree/main/examples/evan)
-shows every widget with the code that creates it. See
+shows the library's own examples. See
 [docs/guillaume.md](docs/guillaume.md) for how guillaume builds, lays out and
 themes them.
 

@@ -14,7 +14,9 @@ engine's job. In this repository that engine is evan.
 - Composes the UI with an ECS: entities carry components, systems run in the
   Event, Measure, Layout and Render phases.
 - Builds and lays out widgets such as views, text, buttons, images and lists
-  through the builders under `guillaume/entities/`.
+  through the builders under `guillaume/entities/`. The
+  [getting-started pages](getting-started/README.md) show one builder call per
+  widget in a scene you can run.
 - Manages scenes and their transitions, with `onEnter()` and `onExit()`
   called at the right time.
 - Routes typed events to subscribers.
@@ -62,10 +64,14 @@ engine's job. In this repository that engine is evan.
   registered in `HomeScene::onEnter()` (`context().showStatus`) to update the
   status line.
 - Two more buttons of `HomeScene` call `goToScene<...>()` to open the
-  widget gallery: eleven scenes under `src/scenes/gallery/`, one file per
-  family of widgets, plus the theme (colour schemes, tokens, accessibility)
-  and the two storages. The table is in the
+  widget gallery: eleven family scenes under `src/scenes/gallery/`, one file
+  per family of widgets, plus the theme (colour schemes, tokens,
+  accessibility) and the two storages. The table is in the
   [README](../README.md#guillaume-the-widget-gallery).
+- Each widget also has its own example scene under `src/scenes/widgets/`, one
+  file per widget. A family page opens it with a button, and
+  `GETTING_STARTED_WIDGET=<slug>` opens it by name. The scene is what the
+  matching [getting-started page](getting-started/README.md) quotes.
 - `HomeScene::onExit()` clears the callback, the entity registry and the
   cached widget pointers, which is the pattern to copy when adding a scene.
 - Scenes are created by guillaume with the arguments of the `Scene`
@@ -81,6 +87,10 @@ engine's job. In this repository that engine is evan.
 | `src/scenes/gallery/GalleryPages.hpp` | The gallery pages and the table of what each one shows. |
 | `src/scenes/gallery/Page.cpp` | The column, rows and navigation every page shares. |
 | `src/scenes/gallery/*Page.cpp` | One page each: the code that creates the widgets. |
+| `src/scenes/widgets/WidgetExamples.hpp` | The example page classes and the table of widget slugs. |
+| `src/scenes/widgets/WidgetExamples.cpp` | The slug selector used by `GETTING_STARTED_WIDGET`. |
+| `src/scenes/widgets/*ExamplePage.cpp` | One scene each: the code that creates one widget. |
+| `docs/getting-started/README.md` | The per-widget index, the slug table and the page template. |
 | `src/Application.hpp` | Lists the scenes in `guillaume::Application`. |
 | `platforms/desktop/main.cpp`, `platforms/android/app/cpp/main.cpp` | Construct the application and run `routine()`. |
 | `src/AppContext.hpp` | The state a scene and the host share. |
