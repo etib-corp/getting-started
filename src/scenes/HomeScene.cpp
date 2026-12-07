@@ -33,6 +33,7 @@
 
 #include "AppContext.hpp"
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 namespace app::scenes
 {
@@ -100,11 +101,33 @@ namespace app::scenes
 					break;
 			}
 		}
+
+		/**
+		 * @brief Open the widget example named by GETTING_STARTED_WIDGET.
+		 *
+		 * `GETTING_STARTED_WIDGET=button ./build/bin/getting_started` starts
+		 * on the button example page (see scenes/widgets/WidgetExamples.hpp
+		 * for the slugs). Only on the first entry of the home scene, so the
+		 * Home buttons work normally afterwards.
+		 * @param home The home scene.
+		 */
+		void openRequestedWidget(HomeScene &home)
+		{
+			static bool done  = false;
+			const char *value = std::getenv("GETTING_STARTED_WIDGET");
+
+			if (done || value == nullptr) {
+				return;
+			}
+			done = true;
+			widgets::openWidgetExample(home, value);
+		}
 	}	 // namespace
 
 	void HomeScene::onEnter(void)
 	{
 		openRequestedPage(*this);
+		openRequestedWidget(*this);
 
 		auto &registry = getComponentRegistry();
 

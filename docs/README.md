@@ -62,3 +62,11 @@ The full walkthrough is in the
 Start with [evan.md](evan.md) for the bottom layer, then
 [guillaume.md](guillaume.md) for the scenes and widgets, then
 [mais.md](mais.md) for the script.
+
+## Per-widget getting-started pages
+
+The library pages stop at the family of a widget. The
+[getting-started pages](getting-started/README.md) continue with one page per
+widget: the scene that creates it, how to open that scene by tap and by name,
+and the `[gallery]` line each interaction prints. The page is also the place
+to start when adding a widget to the application.

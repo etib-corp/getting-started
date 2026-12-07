@@ -165,6 +165,17 @@ namespace app::scenes::gallery
 			_page->setEntities(_rows);
 		}
 
+		/**
+		 * @brief Add a Back / Home row and lay out the page.
+		 *
+		 * Used by a widget example page: Back returns to the family page the
+		 * widget belongs to.
+		 * @param label Text of the Back button, naming the family page.
+		 * @param back Handler called by the Back button.
+		 */
+		void endPageWithBack(const std::string &label,
+							 std::function<void(void)> back);
+
 		private:
 		std::shared_ptr<guillaume::entities::View> _page;	 ///< Root column
 		Entities _rows;										 ///< Title and rows

@@ -29,6 +29,7 @@
 #include "scenes/gallery/GalleryPages.hpp"
 
 #include <iostream>
+#include <utility>
 
 namespace app::scenes::gallery
 {
@@ -101,6 +102,30 @@ namespace app::scenes::gallery
 		children.insert(children.end(), widgets.begin(), widgets.end());
 		row->setEntities(children);
 		_rows.push_back(row);
+	}
+
+	void Page::endPageWithBack(const std::string &label,
+							   std::function<void(void)> back)
+	{
+		using Button = guillaume::entities::Button;
+
+		auto row = beginRow();
+		Button::Builder buttonBuilder(getComponentRegistry(), *row);
+		auto backButton = buttonBuilder.makeIconButton(
+			row, label, "arrow_back",
+			guillaume::components::Glyph::Style::Outlined, std::move(back),
+			Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
+			false);
+		auto home = buttonBuilder.makeIconButton(
+			row, "Home", "home", guillaume::components::Glyph::Style::Outlined,
+			[this]() {
+				goToScene<HomeScene>();
+			},
+			Button::Color::Outlined, Button::Shape::Round, Button::Size::Small,
+			false);
+		endRow(row, "Pages", { backButton, home });
+
+		_page->setEntities(_rows);
 	}
 
 }	 // namespace app::scenes::gallery
