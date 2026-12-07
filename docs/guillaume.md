@@ -87,7 +87,7 @@ engine's job. In this repository that engine is evan.
 
 ## Version
 
-The application pins guillaume `v2026.6.3` in `cmake/Dependencies.cmake`. To
+The application pins guillaume `v2026.7.1` in `cmake/Dependencies.cmake`. To
 move to a newer revision, change it there and rebuild; see "Update a library"
 in the [README](../README.md#update-a-library).
 
