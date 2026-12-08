@@ -58,4 +58,12 @@ namespace app::scenes::widgets
 	 */
 	void openWidgetExample(HomeScene &home, const std::string &slug);
 
+	/// Example page for FloatingActionButton: variants, sizes and options.
+	class FloatingActionButtonExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 }	 // namespace app::scenes::widgets
