@@ -49,6 +49,21 @@
 namespace app::scenes::widgets
 {
 	/**
+	 * @brief Example page for FloatingActionButtonMenu: a speed dial with a
+	 * trigger and three actions.
+	 */
+	class FloatingActionButtonMenuExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the menus.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

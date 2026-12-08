@@ -43,6 +43,8 @@
 #include <guillaume/entities/icon_button.hpp>
 #include <guillaume/entities/segmented_button.hpp>
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 namespace app::scenes::gallery
 {
 	namespace entities = guillaume::entities;
@@ -154,6 +156,15 @@ namespace app::scenes::gallery
 					.addAction("chat", "Chat", logger("FAB menu: chat"))
 					.addAction("call", "Call", logger("FAB menu: call"))
 					.makeFloatingActionButtonMenu(row, "add"));
+
+			Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeButton(
+				row, "FloatingActionButtonMenu page",
+				[this]() {
+					goToScene<widgets::FloatingActionButtonMenuExamplePage>();
+				},
+				Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
+				false));
 			endRow(row, "FAB", widgets);
 		}
 
