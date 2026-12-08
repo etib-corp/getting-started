@@ -28,6 +28,7 @@
  */
 
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 #include <cstddef>
 #include <string>
@@ -113,6 +114,16 @@ namespace app::scenes::gallery
 			toggle->setIsToggle(true);
 			toggle->setSelectedIconGlyphName("bookmark_added");
 			widgets.push_back(toggle);
+
+			// The button that opens the dedicated page of this widget.
+			Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeButton(
+				row, "IconButton page",
+				[this]() {
+					goToScene<widgets::IconButtonExamplePage>();
+				},
+				Button::Color::Text, Button::Shape::Round, Button::Size::Small,
+				false));
 			endRow(row, "IconButton", widgets);
 		}
 

@@ -70,3 +70,8 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+The pages written so far start with
+[IconButton](getting-started/icon-button.md): its four variants, its three
+sizes, a toggle and the builder options, each with the code of the scene that
+builds it.
