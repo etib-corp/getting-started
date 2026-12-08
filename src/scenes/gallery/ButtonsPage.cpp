@@ -28,6 +28,7 @@
  */
 
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 #include <cstddef>
 #include <string>
@@ -175,6 +176,16 @@ namespace app::scenes::gallery
 				});
 			multi->setSegmentDisabled(2, true);
 			widgets.push_back(multi);
+
+			Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeIconButton(
+				row, "SegmentedButton page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::SegmentedButtonExamplePage>();
+				},
+				Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
+				false));
 			endRow(row, "SegmentedButton", widgets);
 		}
 

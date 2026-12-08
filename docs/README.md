@@ -70,3 +70,8 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+So far [`segmented-button.md`](getting-started/segmented-button.md) documents
+`SegmentedButton`: the two selection modes, the builder options and the 76 dp
+minimum segment width, quoted from
+`src/scenes/widgets/SegmentedButtonExamplePage.cpp`.

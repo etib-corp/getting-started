@@ -85,6 +85,10 @@ Each scene lives in `src/scenes/widgets/<Widget>ExamplePage.cpp` and is
 declared in `src/scenes/widgets/WidgetExamples.hpp`. The selector is
 `openWidgetExample()` in `src/scenes/widgets/WidgetExamples.cpp`.
 
+Pages exist so far: [`segmented-button.md`](segmented-button.md). It follows
+the template below, quotes `SegmentedButtonExamplePage` and is the example of
+the conventions.
+
 ## Page template
 
 Each widget page is `docs/getting-started/<slug>.md` and uses this template.
