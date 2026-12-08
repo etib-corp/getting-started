@@ -70,3 +70,9 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+The extended floating action button's page is
+[ExtendedFloatingActionButton](getting-started/extended-floating-action-button.md):
+its collapsed and extended states, its four colour variants, its three sizes,
+and its lowered and disabled styles, each with the code of the scene that
+builds it.

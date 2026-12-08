@@ -26,6 +26,7 @@
 
 #include "scenes/HomeScene.hpp"
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 /**
  * @file
@@ -47,6 +48,7 @@ namespace app
 		scenes::gallery::ContainersPage, scenes::gallery::ListsPage,
 		scenes::gallery::FeedbackPage, scenes::gallery::NavigationPage,
 		scenes::gallery::DrawerPage, scenes::gallery::MeshPage,
-		scenes::gallery::ThemePage, scenes::gallery::StoragePage>;
+		scenes::gallery::ThemePage, scenes::gallery::StoragePage,
+		scenes::widgets::ExtendedFloatingActionButtonExamplePage>;
 
 }	 // namespace app

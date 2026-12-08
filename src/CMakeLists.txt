@@ -28,6 +28,7 @@ add_library(${APP_NAME}_core STATIC
     scenes/gallery/ThemePage.cpp
     scenes/gallery/StoragePage.cpp
     scenes/widgets/WidgetExamples.cpp
+    scenes/widgets/ExtendedFloatingActionButtonExamplePage.cpp
 )
 
 target_include_directories(${APP_NAME}_core

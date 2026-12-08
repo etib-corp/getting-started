@@ -58,4 +58,13 @@ namespace app::scenes::widgets
 	 */
 	void openWidgetExample(HomeScene &home, const std::string &slug);
 
+	/// Example page for ExtendedFloatingActionButton: the collapsed and
+	/// extended states, variants, sizes and options.
+	class ExtendedFloatingActionButtonExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 }	 // namespace app::scenes::widgets

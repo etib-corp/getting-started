@@ -28,6 +28,7 @@
  */
 
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 #include <cstddef>
 #include <string>
@@ -154,6 +155,17 @@ namespace app::scenes::gallery
 					.addAction("chat", "Chat", logger("FAB menu: chat"))
 					.addAction("call", "Call", logger("FAB menu: call"))
 					.makeFloatingActionButtonMenu(row, "add"));
+
+			// The button that opens the dedicated page of this widget.
+			Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeButton(
+				row, "ExtendedFloatingActionButton page",
+				[this]() {
+					goToScene<
+						widgets::ExtendedFloatingActionButtonExamplePage>();
+				},
+				Button::Color::Text, Button::Shape::Round, Button::Size::Small,
+				false));
 			endRow(row, "FAB", widgets);
 		}
 
