@@ -70,3 +70,8 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+The first page is [`button.md`](getting-started/button.md): what a `Button`
+is, the builder call with its arguments, the six color styles, the two shapes,
+the five sizes and the `with...` options, quoted from
+`src/scenes/widgets/ButtonExamplePage.cpp`.

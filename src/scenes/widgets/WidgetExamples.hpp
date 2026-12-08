@@ -22,7 +22,10 @@
 
 #pragma once
 
+#include <memory>
 #include <string>
+
+#include <guillaume/entities/button.hpp>
 
 #include "scenes/gallery/GalleryPages.hpp"
 
@@ -48,6 +51,30 @@
 
 namespace app::scenes::widgets
 {
+	/**
+	 * @brief The Button example page: one button per color style, a
+	 * disabled button, an icon-and-label button and a toggle.
+	 */
+	class ButtonExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the buttons.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Remove the buttons and the reference to the toggle.
+		 */
+		void onExit(void) override;
+
+		private:
+		/// The toggle button, read by its own click handler.
+		std::shared_ptr<guillaume::entities::Button> _toggle;
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *

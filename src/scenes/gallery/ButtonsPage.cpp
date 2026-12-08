@@ -28,6 +28,7 @@
  */
 
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 #include <cstddef>
 #include <string>
@@ -86,6 +87,14 @@ namespace app::scenes::gallery
 				Button::Size::Small, false);
 			disabled->setDisabled(true);
 			widgets.push_back(disabled);
+			widgets.push_back(builder.makeIconButton(
+				row, "Button page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::ButtonExamplePage>();
+				},
+				Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
+				false));
 			endRow(row, "Button", widgets);
 		}
 
