@@ -69,4 +69,6 @@ The library pages stop at the family of a widget. The
 [getting-started pages](getting-started/README.md) continue with one page per
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
-to start when adding a widget to the application.
+to start when adding a widget to the application. The first one is the
+[View page](getting-started/view.md), the container every other widget is
+placed in.

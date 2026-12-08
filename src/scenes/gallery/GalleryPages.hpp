@@ -51,7 +51,7 @@
  * | 1 | ButtonsPage.cpp | Button, IconButton, FABs, FAB menu, SegmentedButton |
  * | 2 | SelectionPage.cpp | Checkbox, RadioButton, RadioGroup, Switch, Chip |
  * | 3 | TextPage.cpp | Text, Icon, Image, TextField, Search |
- * | 4 | ContainersPage.cpp | Surface, Card |
+ * | 4 | ContainersPage.cpp | Surface, Card; opens the View page |
  * | 5 | ListsPage.cpp | Divider, Badge, List |
  * | 6 | FeedbackPage.cpp | ProgressIndicator, LoadingIndicator, Snackbar,
  * Dialog, Menu, Tooltip | | 7 | NavigationPage.cpp | AppBar, NavigationBar | |
@@ -205,7 +205,7 @@ namespace app::scenes::gallery
 		void onEnter(void) override;
 	};
 
-	/// Page 4: Surface, Card.
+	/// Page 4: Surface, Card; opens the View page.
 	class ContainersPage: public Page
 	{
 		public:
