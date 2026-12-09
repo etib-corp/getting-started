@@ -49,6 +49,24 @@
 namespace app::scenes::widgets
 {
 	/**
+	 * @brief The Switch example: the three variants and the disabled state.
+	 *
+	 * Opened by the Switch button of the Selection page, or at start-up with
+	 * GETTING_STARTED_WIDGET=switch. Its Back button returns to the Selection
+	 * page.
+	 */
+	class SwitchExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the switches and the navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

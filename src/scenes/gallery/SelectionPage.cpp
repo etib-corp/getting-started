@@ -39,6 +39,8 @@
 #include <guillaume/entities/radio_group.hpp>
 #include <guillaume/entities/switch.hpp>
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 namespace app::scenes::gallery
 {
 	namespace entities = guillaume::entities;
@@ -127,6 +129,21 @@ namespace app::scenes::gallery
 			widgets.push_back(builder.makeSwitch(row, Switch::Variant::Disabled,
 												 true, "", "Disabled"));
 			endRow(row, "Switch", widgets);
+		}
+
+		// The Switch example page, reachable by tap as well as by
+		// GETTING_STARTED_WIDGET=switch.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto page = builder.makeButton(
+				row, "Switch page",
+				[this]() {
+					goToScene<widgets::SwitchExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Widget page", { page });
 		}
 
 		// Chips: the four variants.
