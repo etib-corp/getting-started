@@ -58,4 +58,12 @@ namespace app::scenes::widgets
 	 */
 	void openWidgetExample(HomeScene &home, const std::string &slug);
 
+	/// Icon: a glyph of the Material Symbols font, chosen by name.
+	class IconExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 }	 // namespace app::scenes::widgets
