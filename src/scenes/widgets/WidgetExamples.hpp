@@ -58,4 +58,12 @@ namespace app::scenes::widgets
 	 */
 	void openWidgetExample(HomeScene &home, const std::string &slug);
 
+	/// Image: a texture drawn stretched over its bounds.
+	class ImageExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 }	 // namespace app::scenes::widgets

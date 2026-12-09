@@ -32,8 +32,9 @@ namespace app::scenes::widgets
 	void openWidgetExample(HomeScene &home, const std::string &slug)
 	{
 		// One case per widget; a slug without a page yet does nothing.
-		(void)home;
-		(void)slug;
+		if (slug == "image") {
+			home.goToScene<ImageExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets

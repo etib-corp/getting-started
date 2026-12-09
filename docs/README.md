@@ -70,3 +70,8 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+So far [`image.md`](getting-started/image.md) documents `Image`: where its
+texture comes from, `makeImage()` and the builder options, `LoadState` and the
+fallback path, and how `setSize()` and `setAspectRatio()` size the widget,
+quoted from `src/scenes/widgets/ImageExamplePage.cpp`.
