@@ -85,6 +85,10 @@ Each scene lives in `src/scenes/widgets/<Widget>ExamplePage.cpp` and is
 declared in `src/scenes/widgets/WidgetExamples.hpp`. The selector is
 `openWidgetExample()` in `src/scenes/widgets/WidgetExamples.cpp`.
 
+Pages exist so far: [`radio-button.md`](radio-button.md). It follows the
+template below, quotes `RadioButtonExamplePage` and covers the three variants,
+the press handler and the builder options.
+
 ## Page template
 
 Each widget page is `docs/getting-started/<slug>.md` and uses this template.

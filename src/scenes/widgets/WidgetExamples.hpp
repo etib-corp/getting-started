@@ -49,6 +49,21 @@
 namespace app::scenes::widgets
 {
 	/**
+	 * @brief The RadioButton example page: the three variants, two radios
+	 * that select independently, and the builder options.
+	 */
+	class RadioButtonExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the radio buttons.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing
