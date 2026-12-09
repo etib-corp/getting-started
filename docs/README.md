@@ -70,3 +70,7 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+So far [`chip.md`](getting-started/chip.md) documents `Chip`: the four
+variants, selection, the two modes and the builder options, quoted from
+`src/scenes/widgets/ChipExamplePage.cpp`.

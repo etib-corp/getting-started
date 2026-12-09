@@ -28,6 +28,7 @@
  */
 
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 #include <string>
 
@@ -151,6 +152,16 @@ namespace app::scenes::gallery
 											 "Outlined", "", false);
 			outlined->setMode(Chip::Mode::Outlined);
 			widgets.push_back(outlined);
+
+			entities::Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeIconButton(
+				row, "Chip page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::ChipExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
 			endRow(row, "Chip", widgets);
 		}
 

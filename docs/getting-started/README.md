@@ -85,6 +85,10 @@ Each scene lives in `src/scenes/widgets/<Widget>ExamplePage.cpp` and is
 declared in `src/scenes/widgets/WidgetExamples.hpp`. The selector is
 `openWidgetExample()` in `src/scenes/widgets/WidgetExamples.cpp`.
 
+Pages exist so far: [`chip.md`](chip.md). It follows the template below,
+quotes `ChipExamplePage` and covers the four variants, selection, the two
+modes and the builder options.
+
 ## Page template
 
 Each widget page is `docs/getting-started/<slug>.md` and uses this template.
