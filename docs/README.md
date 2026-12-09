@@ -70,3 +70,7 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+So far [`checkbox.md`](getting-started/checkbox.md) documents `Checkbox`: the
+three states, the three variants and the builder options, quoted from
+`src/scenes/widgets/CheckboxExamplePage.cpp`.

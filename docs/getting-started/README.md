@@ -85,6 +85,10 @@ Each scene lives in `src/scenes/widgets/<Widget>ExamplePage.cpp` and is
 declared in `src/scenes/widgets/WidgetExamples.hpp`. The selector is
 `openWidgetExample()` in `src/scenes/widgets/WidgetExamples.cpp`.
 
+Pages exist so far: [`checkbox.md`](checkbox.md). It follows the template
+below, quotes `CheckboxExamplePage` and covers the three states, the three
+variants and the builder options.
+
 ## Page template
 
 Each widget page is `docs/getting-started/<slug>.md` and uses this template.

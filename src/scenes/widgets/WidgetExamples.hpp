@@ -49,6 +49,21 @@
 namespace app::scenes::widgets
 {
 	/**
+	 * @brief The Checkbox example page: the three states, the Error and
+	 * Disabled variants, and the builder options.
+	 */
+	class CheckboxExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the checkboxes.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing
