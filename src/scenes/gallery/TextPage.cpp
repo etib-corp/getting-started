@@ -35,11 +35,14 @@
 
 #include <guillaume/theme.hpp>
 
+#include <guillaume/entities/button.hpp>
 #include <guillaume/entities/icon.hpp>
 #include <guillaume/entities/image.hpp>
 #include <guillaume/entities/search.hpp>
 #include <guillaume/entities/text.hpp>
 #include <guillaume/entities/text_field.hpp>
+
+#include "scenes/widgets/WidgetExamples.hpp"
 
 namespace app::scenes::gallery
 {
@@ -113,6 +116,15 @@ namespace app::scenes::gallery
 									  "", "error", "", true, "abc");
 			error->setErrorText("Enter a number");
 			widgets.push_back(error);
+			entities::Button::Builder buttonBuilder(registry, *row);
+			widgets.push_back(buttonBuilder.makeIconButton(
+				row, "TextField page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::TextFieldExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
 			endRow(row, "TextField", widgets);
 		}
 

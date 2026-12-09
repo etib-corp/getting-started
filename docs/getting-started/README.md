@@ -62,7 +62,7 @@ the widgets appear on that page.
 | `Text` | `text` — `text.md` | `TextExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text` |
 | `Icon` | `icon` — `icon.md` | `IconExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=icon` |
 | `Image` | `image` — `image.md` | `ImageExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=image` |
-| `TextField` | `text-field` — `text-field.md` | `TextFieldExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text-field` |
+| `TextField` | `text-field` — [`text-field.md`](text-field.md) | `TextFieldExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text-field` |
 | `Search` | `search` — `search.md` | `SearchExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=search` |
 | `Surface` | `surface` — `surface.md` | `SurfaceExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=surface` |
 | `Card` | `card` — `card.md` | `CardExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=card` |
@@ -115,7 +115,7 @@ Replace the angle-bracketed parts; keep the section order.
 
 ## See also
 
-- [guillaume `<header>.hpp`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/<header>.hpp)
+- [guillaume `<header>.hpp`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/<header>.hpp)
 - Family page: [`<Family>Page`](../../src/scenes/gallery/<Family>Page.cpp)
 - Gallery page: [widget gallery](../../README.md#guillaume-the-widget-gallery)
 ````
@@ -127,7 +127,7 @@ Replace the angle-bracketed parts; keep the section order.
   When the scene changes, the page changes with it.
 - **Link the API, do not restate it.** An API name links to its header at the
   pinned revision,
-  `https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/`.
+  `https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/`.
   The page shows one call in context; guillaume's own documentation stays the
   reference.
 - **One page per widget.** The file name is the slug; add its row to the table
@@ -145,7 +145,7 @@ above have a builder and a page. The other 12 are not widgets of their own:
 
 | Header | Kind | Documented in |
 | --- | --- | --- |
-| `builder_base.hpp` | Base class of every widget builder | `view.md` (a custom builder is out of scope for a getting-started page); [source](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/builder_base.hpp) |
+| `builder_base.hpp` | Base class of every widget builder | `view.md` (a custom builder is out of scope for a getting-started page); [source](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/builder_base.hpp) |
 | `button_base.hpp` | Shared state of the button family | `button.md`, `icon-button.md` and `floating-action-button.md` |
 | `button_style.hpp` | Style tables of the buttons | `button.md` |
 | `fab_style.hpp` | Style of the floating action buttons | `floating-action-button.md` |
