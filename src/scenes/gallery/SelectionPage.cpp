@@ -28,6 +28,7 @@
  */
 
 #include "scenes/gallery/GalleryPages.hpp"
+#include "scenes/widgets/WidgetExamples.hpp"
 
 #include <string>
 
@@ -105,6 +106,16 @@ namespace app::scenes::gallery
 			auto group = groupBuilder.makeRadioGroup(
 				row, { "Small", "Medium", "Large" });
 			widgets.push_back(group);
+
+			entities::Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeIconButton(
+				row, "RadioGroup page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::RadioGroupExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
 			endRow(row, "Radio", widgets);
 		}
 
