@@ -85,6 +85,10 @@ Each scene lives in `src/scenes/widgets/<Widget>ExamplePage.cpp` and is
 declared in `src/scenes/widgets/WidgetExamples.hpp`. The selector is
 `openWidgetExample()` in `src/scenes/widgets/WidgetExamples.cpp`.
 
+Pages exist so far: [`text.md`](text.md). It follows the template below,
+quotes `TextExamplePage`, and covers the type roles, the colour roles, the
+explicit font size, the builder options and a text changed at run time.
+
 ## Page template
 
 Each widget page is `docs/getting-started/<slug>.md` and uses this template.

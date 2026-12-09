@@ -22,6 +22,7 @@
 
 #pragma once
 
+#include <memory>
 #include <string>
 
 #include "scenes/gallery/GalleryPages.hpp"
@@ -48,6 +49,33 @@
 
 namespace app::scenes::widgets
 {
+	/**
+	 * @brief The Text example page: the type roles, the colour roles, an
+	 * explicit font size, the builder options and a text changed at run
+	 * time.
+	 */
+	class TextExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the texts.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Release the text changed at run time.
+		 */
+		void onExit(void) override;
+
+		private:
+		/// The text the Update button rewrites.
+		std::shared_ptr<guillaume::entities::Text> _runtime;
+		/// Number of presses of the Update button.
+		int _updates { 0 };
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *

@@ -70,3 +70,8 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+So far [`text.md`](getting-started/text.md) documents `Text`: the two
+`makeText()` overloads, the type roles, the colour roles, the builder options
+and how to change a text after creation, quoted from
+`src/scenes/widgets/TextExamplePage.cpp`.
