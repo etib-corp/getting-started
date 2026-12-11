@@ -146,6 +146,21 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The SegmentedButton example page: single and multiple
+	 * selection, a disabled segment and the builder options.
+	 */
+	class SegmentedButtonExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the segmented buttons.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

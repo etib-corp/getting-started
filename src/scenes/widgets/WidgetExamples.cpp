@@ -53,6 +53,9 @@ namespace app::scenes::widgets
 		if (slug == "floating-action-button-menu") {
 			home.goToScene<FloatingActionButtonMenuExamplePage>();
 		}
+		if (slug == "segmented-button") {
+			home.goToScene<SegmentedButtonExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
