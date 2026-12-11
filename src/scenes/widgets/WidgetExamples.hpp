@@ -224,6 +224,25 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The Chip example page: the four variants, selected and not, the
+	 * two modes and the builder options.
+	 *
+	 * Opened by the Chip page button of the Selection page, or at start-up
+	 * with GETTING_STARTED_WIDGET=chip. Its Back button returns to the
+	 * Selection page.
+	 */
+	class ChipExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the chips and the navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

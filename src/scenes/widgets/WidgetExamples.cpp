@@ -68,6 +68,9 @@ namespace app::scenes::widgets
 		if (slug == "switch") {
 			home.goToScene<SwitchExamplePage>();
 		}
+		if (slug == "chip") {
+			home.goToScene<ChipExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
