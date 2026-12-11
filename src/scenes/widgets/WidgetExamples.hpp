@@ -113,6 +113,14 @@ namespace app::scenes::widgets
 		void onEnter(void) override;
 	};
 
+	/// Example page for FloatingActionButton: variants, sizes and options.
+	class FloatingActionButtonExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *
