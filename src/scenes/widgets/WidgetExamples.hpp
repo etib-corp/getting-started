@@ -105,6 +105,14 @@ namespace app::scenes::widgets
 		std::shared_ptr<guillaume::entities::Button> _toggle;
 	};
 
+	/// Example page for IconButton: variants, sizes and options.
+	class IconButtonExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *

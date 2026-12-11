@@ -41,6 +41,9 @@ namespace app::scenes::widgets
 		if (slug == "button") {
 			home.goToScene<ButtonExamplePage>();
 		}
+		if (slug == "icon-button") {
+			home.goToScene<IconButtonExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
