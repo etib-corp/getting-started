@@ -38,6 +38,9 @@ namespace app::scenes::widgets
 		if (slug == "view") {
 			home.goToScene<ViewExamplePage>();
 		}
+		if (slug == "button") {
+			home.goToScene<ButtonExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
