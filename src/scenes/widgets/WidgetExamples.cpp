@@ -71,6 +71,9 @@ namespace app::scenes::widgets
 		if (slug == "chip") {
 			home.goToScene<ChipExamplePage>();
 		}
+		if (slug == "text") {
+			home.goToScene<TextExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
