@@ -199,6 +199,16 @@ namespace app::scenes::gallery
 				Button::Color::Text, Button::Shape::Round, Button::Size::Small,
 				false));
 
+
+			Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeButton(
+				row, "FloatingActionButtonMenu page",
+				[this]() {
+					goToScene<widgets::FloatingActionButtonMenuExamplePage>();
+				},
+				Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
+				false));
+
 			endRow(row, "FAB", widgets);
 		}
 
