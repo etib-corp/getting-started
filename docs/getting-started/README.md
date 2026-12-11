@@ -55,7 +55,7 @@ the widgets appear on that page.
 | `FloatingActionButtonMenu` | `floating-action-button-menu` — [`floating-action-button-menu.md`](floating-action-button-menu.md) | `FloatingActionButtonMenuExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=floating-action-button-menu` |
 | `SegmentedButton` | `segmented-button` — [`segmented-button.md`](segmented-button.md) | `SegmentedButtonExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=segmented-button` |
 | `Checkbox` | `checkbox` — [`checkbox.md`](checkbox.md) | `CheckboxExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=checkbox` |
-| `RadioButton` | `radio-button` — `radio-button.md` | `RadioButtonExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=radio-button` |
+| `RadioButton` | `radio-button` — [`radio-button.md`](radio-button.md) | `RadioButtonExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=radio-button` |
 | `RadioGroup` | `radio-group` — `radio-group.md` | `RadioGroupExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=radio-group` |
 | `Switch` | `switch` — `switch.md` | `SwitchExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=switch` |
 | `Chip` | `chip` — `chip.md` | `ChipExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=chip` |

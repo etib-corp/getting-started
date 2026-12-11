@@ -59,6 +59,9 @@ namespace app::scenes::widgets
 		if (slug == "checkbox") {
 			home.goToScene<CheckboxExamplePage>();
 		}
+		if (slug == "radio-button") {
+			home.goToScene<RadioButtonExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
