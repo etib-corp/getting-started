@@ -3,14 +3,14 @@
 A `Button` is a Material 3 common button: a clickable container with a text
 label and an optional icon, in one of six color styles. It is the widget for
 an action a person triggers by name; when the action has no room for a label,
-[`IconButton`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/icon_button.hpp)
+[`IconButton`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/icon_button.hpp)
 shows an icon alone.
 
 `Button` is not `IconButton`: the two are separate entities with separate
 builders. The icon-and-label button is `makeIconButton()` on the `Button`
 builder — an icon added to a `Button`, not an `IconButton`. The `Button` and
 the icon-only `IconButton` share their state through
-[`button_base.hpp`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/button_base.hpp).
+[`button_base.hpp`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/button_base.hpp).
 
 ## Minimal example
 
@@ -232,8 +232,8 @@ loop lets the script react.
 
 ## See also
 
-- [guillaume `button.hpp`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/button.hpp)
-- [guillaume `button_base.hpp`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/button_base.hpp)
-- [guillaume `common_button.hpp`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/components/common_button.hpp)
+- [guillaume `button.hpp`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/button.hpp)
+- [guillaume `button_base.hpp`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/button_base.hpp)
+- [guillaume `common_button.hpp`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/components/common_button.hpp)
 - Family page: [`ButtonsPage`](../../src/scenes/gallery/ButtonsPage.cpp)
 - Gallery page: [widget gallery](../../README.md#guillaume-the-widget-gallery)

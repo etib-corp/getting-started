@@ -6,7 +6,7 @@ is placed in.
 
 ## What a View is
 
-[`View`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/view.hpp)
+[`View`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/view.hpp)
 has no component of its own. Its state lives in the components
 `Transform` (the pose of its top-left corner), `Color` (the background),
 `Borders` (the corner radius) and `Layout` (axis, alignments, spacing,
@@ -265,6 +265,6 @@ texts, both with a fixed size, followed by five buttons. Each click prints a
 
 ## See also
 
-- [guillaume `view.hpp`](https://github.com/etib-corp/guillaume/blob/15a2426dfa7892823126cfc6eb653d81f06fd093/headers/guillaume/entities/view.hpp)
+- [guillaume `view.hpp`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/entities/view.hpp)
 - Family page: [`ContainersPage`](../../src/scenes/gallery/ContainersPage.cpp)
 - Gallery page: [widget gallery](../../README.md#guillaume-the-widget-gallery)

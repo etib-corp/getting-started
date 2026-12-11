@@ -69,10 +69,6 @@ The library pages stop at the family of a widget. The
 [getting-started pages](getting-started/README.md) continue with one page per
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
-to start when adding a widget to the application.
-
-So far [`text-field.md`](getting-started/text-field.md) documents `TextField`:
-the `Filled` and `Outlined` variants, `makeTextField()` and the builder
-options, the change and focus callbacks, and where the `KeyboardControl` and
-`TextInput` systems edit the text, quoted from
-`src/scenes/widgets/TextFieldExamplePage.cpp`.
+to start when adding a widget to the application: begin with the
+[`View` page](getting-started/view.md), a complete single-widget example, then
+follow the [index](getting-started/README.md) for the other widgets.

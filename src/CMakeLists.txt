@@ -28,23 +28,23 @@ add_library(${APP_NAME}_core STATIC
     scenes/gallery/ThemePage.cpp
     scenes/gallery/StoragePage.cpp
     scenes/widgets/WidgetExamples.cpp
-    scenes/widgets/SearchExamplePage.cpp
-    scenes/widgets/ImageExamplePage.cpp
-    scenes/widgets/IconExamplePage.cpp
-    scenes/widgets/TextExamplePage.cpp
-    scenes/widgets/ChipExamplePage.cpp
-    scenes/widgets/SwitchExamplePage.cpp
-    scenes/widgets/RadioGroupExamplePage.cpp
-    scenes/widgets/RadioButtonExamplePage.cpp
-    scenes/widgets/CheckboxExamplePage.cpp
-    scenes/widgets/SegmentedButtonExamplePage.cpp
-    scenes/widgets/FloatingActionButtonMenuExamplePage.cpp
-    scenes/widgets/ExtendedFloatingActionButtonExamplePage.cpp
-    scenes/widgets/FloatingActionButtonExamplePage.cpp
-    scenes/widgets/IconButtonExamplePage.cpp
     scenes/widgets/ButtonExamplePage.cpp
-    scenes/widgets/ViewExamplePage.cpp
+    scenes/widgets/IconButtonExamplePage.cpp
+    scenes/widgets/FloatingActionButtonExamplePage.cpp
+    scenes/widgets/ExtendedFloatingActionButtonExamplePage.cpp
+    scenes/widgets/FloatingActionButtonMenuExamplePage.cpp
+    scenes/widgets/SegmentedButtonExamplePage.cpp
+    scenes/widgets/CheckboxExamplePage.cpp
+    scenes/widgets/RadioButtonExamplePage.cpp
+    scenes/widgets/RadioGroupExamplePage.cpp
+    scenes/widgets/SwitchExamplePage.cpp
+    scenes/widgets/ChipExamplePage.cpp
+    scenes/widgets/TextExamplePage.cpp
+    scenes/widgets/IconExamplePage.cpp
+    scenes/widgets/ImageExamplePage.cpp
     scenes/widgets/TextFieldExamplePage.cpp
+    scenes/widgets/SearchExamplePage.cpp
+    scenes/widgets/ViewExamplePage.cpp
 )
 
 target_include_directories(${APP_NAME}_core

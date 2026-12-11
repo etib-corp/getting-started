@@ -187,9 +187,7 @@ namespace app::scenes::gallery
 				Button::Color::Text, Button::Shape::Round, Button::Size::Small,
 				false));
 
-
 			// The button that opens the dedicated page of this widget.
-			Button::Builder pageBuilder(registry, *row);
 			widgets.push_back(pageBuilder.makeButton(
 				row, "ExtendedFloatingActionButton page",
 				[this]() {
@@ -199,8 +197,6 @@ namespace app::scenes::gallery
 				Button::Color::Text, Button::Shape::Round, Button::Size::Small,
 				false));
 
-
-			Button::Builder pageBuilder(registry, *row);
 			widgets.push_back(pageBuilder.makeButton(
 				row, "FloatingActionButtonMenu page",
 				[this]() {

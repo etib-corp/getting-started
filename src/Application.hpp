@@ -49,7 +49,19 @@ namespace app
 		scenes::gallery::FeedbackPage, scenes::gallery::NavigationPage,
 		scenes::gallery::DrawerPage, scenes::gallery::MeshPage,
 		scenes::gallery::ThemePage, scenes::gallery::StoragePage,
+		scenes::widgets::ButtonExamplePage,
+		scenes::widgets::IconButtonExamplePage,
+		scenes::widgets::FloatingActionButtonExamplePage,
+		scenes::widgets::ExtendedFloatingActionButtonExamplePage,
+		scenes::widgets::FloatingActionButtonMenuExamplePage,
+		scenes::widgets::SegmentedButtonExamplePage,
+		scenes::widgets::CheckboxExamplePage,
+		scenes::widgets::RadioButtonExamplePage,
+		scenes::widgets::RadioGroupExamplePage,
+		scenes::widgets::SwitchExamplePage, scenes::widgets::ChipExamplePage,
+		scenes::widgets::TextExamplePage, scenes::widgets::IconExamplePage,
+		scenes::widgets::ImageExamplePage,
 		scenes::widgets::TextFieldExamplePage,
-		scenes::widgets::ViewExamplePage>;
+		scenes::widgets::SearchExamplePage, scenes::widgets::ViewExamplePage>;
 
 }	 // namespace app
