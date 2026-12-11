@@ -62,7 +62,7 @@ the widgets appear on that page.
 | `Text` | `text` — `text.md` | `TextExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text` |
 | `Icon` | `icon` — `icon.md` | `IconExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=icon` |
 | `Image` | `image` — `image.md` | `ImageExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=image` |
-| `TextField` | `text-field` — `text-field.md` | `TextFieldExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text-field` |
+| `TextField` | `text-field` — [`text-field.md`](text-field.md) | `TextFieldExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text-field` |
 | `Search` | `search` — `search.md` | `SearchExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=search` |
 | `Surface` | `surface` — `surface.md` | `SurfaceExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=surface` |
 | `Card` | `card` — `card.md` | `CardExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=card` |

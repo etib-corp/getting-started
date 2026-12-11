@@ -50,5 +50,6 @@ namespace app
 		scenes::gallery::DrawerPage, scenes::gallery::MeshPage,
 		scenes::gallery::ThemePage, scenes::gallery::StoragePage,
 		scenes::widgets::IconExamplePage>;
+		scenes::widgets::TextFieldExamplePage>;
 
 }	 // namespace app

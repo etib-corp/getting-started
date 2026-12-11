@@ -71,3 +71,10 @@ widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application. Begin with the
 [`Icon` page](getting-started/icon.md) for a complete single-widget example.
+to start when adding a widget to the application.
+
+So far [`text-field.md`](getting-started/text-field.md) documents `TextField`:
+the `Filled` and `Outlined` variants, `makeTextField()` and the builder
+options, the change and focus callbacks, and where the `KeyboardControl` and
+`TextInput` systems edit the text, quoted from
+`src/scenes/widgets/TextFieldExamplePage.cpp`.

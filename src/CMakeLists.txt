@@ -29,6 +29,7 @@ add_library(${APP_NAME}_core STATIC
     scenes/gallery/StoragePage.cpp
     scenes/widgets/WidgetExamples.cpp
     scenes/widgets/IconExamplePage.cpp
+    scenes/widgets/TextFieldExamplePage.cpp
 )
 
 target_include_directories(${APP_NAME}_core

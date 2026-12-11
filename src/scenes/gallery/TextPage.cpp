@@ -125,6 +125,15 @@ namespace app::scenes::gallery
 									  "", "error", "", true, "abc");
 			error->setErrorText("Enter a number");
 			widgets.push_back(error);
+			entities::Button::Builder buttonBuilder(registry, *row);
+			widgets.push_back(buttonBuilder.makeIconButton(
+				row, "TextField page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::TextFieldExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
 			endRow(row, "TextField", widgets);
 		}
 

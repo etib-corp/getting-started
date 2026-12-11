@@ -34,6 +34,8 @@ namespace app::scenes::widgets
 		// One case per widget; a slug without a page yet does nothing.
 		if (slug == "icon") {
 			home.goToScene<IconExamplePage>();
+		if (slug == "text-field") {
+			home.goToScene<TextFieldExamplePage>();
 		}
 	}
 

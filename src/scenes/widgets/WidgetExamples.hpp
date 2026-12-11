@@ -60,6 +60,8 @@ namespace app::scenes::widgets
 
 	/// Icon: a glyph of the Material Symbols font, chosen by name.
 	class IconExamplePage: public gallery::Page
+	/// TextField: an editable box with a label, icons and an error state.
+	class TextFieldExamplePage: public gallery::Page
 	{
 		public:
 		using Page::Page;
