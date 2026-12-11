@@ -57,7 +57,7 @@ the widgets appear on that page.
 | `Checkbox` | `checkbox` — [`checkbox.md`](checkbox.md) | `CheckboxExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=checkbox` |
 | `RadioButton` | `radio-button` — [`radio-button.md`](radio-button.md) | `RadioButtonExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=radio-button` |
 | `RadioGroup` | `radio-group` — [`radio-group.md`](radio-group.md) | `RadioGroupExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=radio-group` |
-| `Switch` | `switch` — `switch.md` | `SwitchExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=switch` |
+| `Switch` | `switch` — [`switch.md`](switch.md) | `SwitchExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=switch` |
 | `Chip` | `chip` — `chip.md` | `ChipExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=chip` |
 | `Text` | `text` — `text.md` | `TextExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text` |
 | `Icon` | `icon` — `icon.md` | `IconExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=icon` |
