@@ -56,6 +56,9 @@ namespace app::scenes::widgets
 		if (slug == "segmented-button") {
 			home.goToScene<SegmentedButtonExamplePage>();
 		}
+		if (slug == "checkbox") {
+			home.goToScene<CheckboxExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets

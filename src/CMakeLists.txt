@@ -28,6 +28,7 @@ add_library(${APP_NAME}_core STATIC
     scenes/gallery/ThemePage.cpp
     scenes/gallery/StoragePage.cpp
     scenes/widgets/WidgetExamples.cpp
+    scenes/widgets/CheckboxExamplePage.cpp
     scenes/widgets/SegmentedButtonExamplePage.cpp
     scenes/widgets/FloatingActionButtonMenuExamplePage.cpp
     scenes/widgets/ExtendedFloatingActionButtonExamplePage.cpp
