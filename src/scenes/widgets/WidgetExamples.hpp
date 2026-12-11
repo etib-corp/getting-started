@@ -121,6 +121,15 @@ namespace app::scenes::widgets
 		void onEnter(void) override;
 	};
 
+	/// Example page for ExtendedFloatingActionButton: the collapsed and
+	/// extended states, variants, sizes and options.
+	class ExtendedFloatingActionButtonExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *

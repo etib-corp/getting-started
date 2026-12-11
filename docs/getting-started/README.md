@@ -51,7 +51,7 @@ the widgets appear on that page.
 | `Button` | `button` — [`button.md`](button.md) | `ButtonExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=button` |
 | `IconButton` | `icon-button` — [`icon-button.md`](icon-button.md) | `IconButtonExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=icon-button` |
 | `FloatingActionButton` | `floating-action-button` — [`floating-action-button.md`](floating-action-button.md) | `FloatingActionButtonExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=floating-action-button` |
-| `ExtendedFloatingActionButton` | `extended-floating-action-button` — `extended-floating-action-button.md` | `ExtendedFloatingActionButtonExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=extended-floating-action-button` |
+| `ExtendedFloatingActionButton` | `extended-floating-action-button` — [`extended-floating-action-button.md`](extended-floating-action-button.md) | `ExtendedFloatingActionButtonExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=extended-floating-action-button` |
 | `FloatingActionButtonMenu` | `floating-action-button-menu` — `floating-action-button-menu.md` | `FloatingActionButtonMenuExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=floating-action-button-menu` |
 | `SegmentedButton` | `segmented-button` — `segmented-button.md` | `SegmentedButtonExamplePage` | `ButtonsPage` (1) | `GETTING_STARTED_WIDGET=segmented-button` |
 | `Checkbox` | `checkbox` — `checkbox.md` | `CheckboxExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=checkbox` |
