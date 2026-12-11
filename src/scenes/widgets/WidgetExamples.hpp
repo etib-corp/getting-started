@@ -191,6 +191,21 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The RadioGroup example page: one group with a value-change
+	 * handler, a value set from code, and the builder options.
+	 */
+	class RadioGroupExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the radio groups.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

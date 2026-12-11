@@ -62,6 +62,9 @@ namespace app::scenes::widgets
 		if (slug == "radio-button") {
 			home.goToScene<RadioButtonExamplePage>();
 		}
+		if (slug == "radio-group") {
+			home.goToScene<RadioGroupExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
