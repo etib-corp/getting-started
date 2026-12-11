@@ -285,6 +285,15 @@ namespace app::scenes::widgets
 		void onEnter(void) override;
 	};
 
+	/// Search: a search field with a leading icon, a clear button and the
+	/// two Paper variants.
+	class SearchExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *

@@ -72,7 +72,18 @@ namespace app::scenes::gallery
 			for (const auto &[label, role]: roles) {
 				widgets.push_back(builder.makeText(
 					row, label, role, color(SchemeColorRole::OnSurface)));
-			}
+				entities::Button::Builder buttonBuilder(registry, *row);
+			auto pageButton = buttonBuilder.makeIconButton(
+				row, "Search page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::SearchExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Search", { search, pageButton });
+
+		}
 
 			entities::Button::Builder pageBuilder(registry, *row);
 			widgets.push_back(pageBuilder.makeIconButton(
