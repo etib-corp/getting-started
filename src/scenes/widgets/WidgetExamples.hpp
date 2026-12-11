@@ -277,6 +277,14 @@ namespace app::scenes::widgets
 		void onEnter(void) override;
 	};
 
+	/// Image: a texture drawn stretched over its bounds.
+	class ImageExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *

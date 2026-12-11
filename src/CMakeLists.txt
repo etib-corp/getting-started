@@ -28,6 +28,7 @@ add_library(${APP_NAME}_core STATIC
     scenes/gallery/ThemePage.cpp
     scenes/gallery/StoragePage.cpp
     scenes/widgets/WidgetExamples.cpp
+    scenes/widgets/ImageExamplePage.cpp
     scenes/widgets/IconExamplePage.cpp
     scenes/widgets/TextExamplePage.cpp
     scenes/widgets/ChipExamplePage.cpp

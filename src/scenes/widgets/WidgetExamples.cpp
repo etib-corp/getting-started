@@ -77,6 +77,9 @@ namespace app::scenes::widgets
 		if (slug == "icon") {
 			home.goToScene<IconExamplePage>();
 		}
+		if (slug == "image") {
+			home.goToScene<ImageExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets

@@ -113,6 +113,16 @@ namespace app::scenes::gallery
 				entities::Button::Color::Tonal, entities::Button::Shape::Round,
 				entities::Button::Size::Small, false));
 
+			entities::Button::Builder buttonBuilder(registry, *row);
+			widgets.push_back(buttonBuilder.makeIconButton(
+				row, "Image page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::ImageExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
+
 			endRow(row, "Icon, Image", widgets);
 		}
 
