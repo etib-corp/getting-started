@@ -70,3 +70,9 @@ The library pages stop at the family of a widget. The
 widget: the scene that creates it, how to open that scene by tap and by name,
 and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application.
+
+So far [`search.md`](getting-started/search.md) documents `Search`: the
+`SearchBar` and `FullScreen` variants, `makeSearch()` and the builder options,
+the press and clear callbacks, the placeholder, text, trailing icon and loading
+setters, and the difference from a `TextField`, quoted from
+`src/scenes/widgets/SearchExamplePage.cpp`.

@@ -58,4 +58,13 @@ namespace app::scenes::widgets
 	 */
 	void openWidgetExample(HomeScene &home, const std::string &slug);
 
+	/// Search: a search field with a leading icon, a clear button and the
+	/// two Paper variants.
+	class SearchExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 }	 // namespace app::scenes::widgets

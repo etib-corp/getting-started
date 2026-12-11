@@ -35,11 +35,14 @@
 
 #include <guillaume/theme.hpp>
 
+#include <guillaume/entities/button.hpp>
 #include <guillaume/entities/icon.hpp>
 #include <guillaume/entities/image.hpp>
 #include <guillaume/entities/search.hpp>
 #include <guillaume/entities/text.hpp>
 #include <guillaume/entities/text_field.hpp>
+
+#include "scenes/widgets/WidgetExamples.hpp"
 
 namespace app::scenes::gallery
 {
@@ -124,7 +127,16 @@ namespace app::scenes::gallery
 				builder.makeSearch(row, entities::Search::Variant::SearchBar,
 								   "Search the gallery");
 			search->setOnIconPress(logger("Search icon pressed"));
-			endRow(row, "Search", { search });
+			entities::Button::Builder buttonBuilder(registry, *row);
+			auto pageButton = buttonBuilder.makeIconButton(
+				row, "Search page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::SearchExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Search", { search, pageButton });
 		}
 
 		endPage<SelectionPage, ContainersPage>();
