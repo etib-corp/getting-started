@@ -60,7 +60,7 @@ the widgets appear on that page.
 | `Switch` | `switch` — [`switch.md`](switch.md) | `SwitchExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=switch` |
 | `Chip` | `chip` — [`chip.md`](chip.md) | `ChipExamplePage` | `SelectionPage` (2) | `GETTING_STARTED_WIDGET=chip` |
 | `Text` | `text` — [`text.md`](text.md) | `TextExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text` |
-| `Icon` | `icon` — `icon.md` | `IconExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=icon` |
+| `Icon` | `icon` — [`icon.md`](icon.md) | `IconExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=icon` |
 | `Image` | `image` — `image.md` | `ImageExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=image` |
 | `TextField` | `text-field` — [`text-field.md`](text-field.md) | `TextFieldExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=text-field` |
 | `Search` | `search` — `search.md` | `SearchExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=search` |

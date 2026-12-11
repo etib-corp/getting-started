@@ -103,6 +103,16 @@ namespace app::scenes::gallery
 				imageBuilder.makeImage(row, "textures/default_texture.png");
 			image->setSize(64.0f, 64.0f);
 			widgets.push_back(image);
+			entities::Button::Builder buttonBuilder(registry, *row);
+			widgets.push_back(buttonBuilder.makeIconButton(
+				row, "Icon page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::IconExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
+
 			endRow(row, "Icon, Image", widgets);
 		}
 

@@ -269,6 +269,14 @@ namespace app::scenes::widgets
 		int _updates { 0 };
 	};
 
+	/// Icon: a glyph of the Material Symbols font, chosen by name.
+	class IconExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+		void onEnter(void) override;
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *
