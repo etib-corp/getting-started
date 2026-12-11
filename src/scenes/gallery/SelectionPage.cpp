@@ -159,22 +159,16 @@ namespace app::scenes::gallery
 												 true, "check", "With icon"));
 			widgets.push_back(builder.makeSwitch(row, Switch::Variant::Disabled,
 												 true, "", "Disabled"));
-			endRow(row, "Switch", widgets);
-		}
 
-		// The Switch example page, reachable by tap as well as by
-		// GETTING_STARTED_WIDGET=switch.
-		{
-			auto row = beginRow();
-			entities::Button::Builder builder(registry, *row);
-			auto page = builder.makeButton(
+			entities::Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeButton(
 				row, "Switch page",
 				[this]() {
 					goToScene<widgets::SwitchExamplePage>();
 				},
 				entities::Button::Color::Tonal, entities::Button::Shape::Round,
-				entities::Button::Size::Small, false);
-			endRow(row, "Widget page", { page });
+				entities::Button::Size::Small, false));
+			endRow(row, "Switch", widgets);
 		}
 
 		// Chips: the four variants.
