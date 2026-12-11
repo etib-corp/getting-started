@@ -22,6 +22,7 @@
 
 #pragma once
 
+#include <memory>
 #include <string>
 
 #include "scenes/gallery/GalleryPages.hpp"
@@ -48,6 +49,38 @@
 
 namespace app::scenes::widgets
 {
+	/**
+	 * @brief The View example page: a column, a row and their layout.
+	 *
+	 * A filled column and a transparent row, both with a fixed size, plus
+	 * buttons that change the column's axis, spacing, padding, border radius
+	 * and color. Each click prints a `[gallery]` line.
+	 */
+	class ViewExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the examples and their controls.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Remove the examples and their controls.
+		 */
+		void onExit(void) override;
+
+		private:
+		std::shared_ptr<guillaume::entities::View>
+			_column;				  ///< Filled column example
+		bool _isVertical  = true;	  ///< Axis of the column
+		bool _isSpaced	  = false;	  ///< Whether the spacing is wide
+		bool _isPadded	  = false;	  ///< Whether the padding is wide
+		bool _isRounded	  = true;	  ///< Whether the corners are rounded
+		bool _isSecondary = true;	  ///< Whether the fill is secondary
+	};
+
 	/**
 	 * @brief Open the example page for a widget slug.
 	 *

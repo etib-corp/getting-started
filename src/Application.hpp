@@ -49,6 +49,7 @@ namespace app
 		scenes::gallery::FeedbackPage, scenes::gallery::NavigationPage,
 		scenes::gallery::DrawerPage, scenes::gallery::MeshPage,
 		scenes::gallery::ThemePage, scenes::gallery::StoragePage,
-		scenes::widgets::TextFieldExamplePage>;
+		scenes::widgets::TextFieldExamplePage,
+		scenes::widgets::ViewExamplePage>;
 
 }	 // namespace app

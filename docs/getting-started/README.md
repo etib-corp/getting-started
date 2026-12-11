@@ -66,7 +66,7 @@ the widgets appear on that page.
 | `Search` | `search` — `search.md` | `SearchExamplePage` | `TextPage` (3) | `GETTING_STARTED_WIDGET=search` |
 | `Surface` | `surface` — `surface.md` | `SurfaceExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=surface` |
 | `Card` | `card` — `card.md` | `CardExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=card` |
-| `View` | `view` — `view.md` | `ViewExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=view` |
+| `View` | `view` — [`view.md`](view.md) | `ViewExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=view` |
 | `Divider` | `divider` — `divider.md` | `DividerExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=divider` |
 | `Badge` | `badge` — `badge.md` | `BadgeExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=badge` |
 | `List` | `list` — `list.md` | `ListExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=list` |

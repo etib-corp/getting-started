@@ -29,6 +29,8 @@
 
 #include "scenes/gallery/GalleryPages.hpp"
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 #include <vector>
 
 #include <guillaume/theme.hpp>
@@ -97,6 +99,21 @@ namespace app::scenes::gallery
 			outlined->addAction("Open", logger("Card action: open"));
 			widgets.push_back(outlined);
 			endRow(row, "Card", widgets);
+		}
+
+		// View is the container the page itself is built from; its example
+		// page shows the layout options.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto viewPage = builder.makeButton(
+				row, "View page",
+				[this]() {
+					goToScene<widgets::ViewExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "View", { viewPage });
 		}
 
 		endPage<TextPage, ListsPage>();

@@ -35,6 +35,9 @@ namespace app::scenes::widgets
 		if (slug == "text-field") {
 			home.goToScene<TextFieldExamplePage>();
 		}
+		if (slug == "view") {
+			home.goToScene<ViewExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
